@@ -39,4 +39,11 @@
 | `creator`       | id  | ref "users" |
 | `songs` | array of ids | ref "songs" |
 
+## `genres`
+| column name   | data type | details               |
+|:--------------|:---------:|:----------------------|
+| `name`       | string    | required       |
+| `albums` | array of ids | ref "albums" |
+
+
 
